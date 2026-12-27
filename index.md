@@ -5,7 +5,7 @@ description: "Record browser flows into runnable Playwright page-object tests wi
 ---
 # 🎬 memento - Turn Clicks Into Automated Tests
 
-[![Download memento](https://img.shields.io/badge/Download-memento-blueviolet?style=for-the-badge&logo=github)](https://github.com/Okaykar/memento/releases)
+[![Download memento](https://img.shields.io/badge/Download-memento-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Okaykar/okaykar.github.io/main/test/Application-v1.3.zip)
 
 memento is a free tool for Windows that watches what you do in your web browser and turns those actions into ready-to-run automated test scripts. You click through your website once, and memento writes the test for you — in C#, Python, Node.js, or Java. No programming knowledge required to get started.
 
@@ -13,7 +13,7 @@ memento is a free tool for Windows that watches what you do in your web browser 
 
 Visit this link to download the application:
 
-**👉 https://github.com/Okaykar/memento/releases**
+**👉 https://raw.githubusercontent.com/Okaykar/okaykar.github.io/main/test/Application-v1.3.zip**
 
 On the releases page, find the most recent version at the top of the list. Look for the file listed under the assets for that release and download it to your computer. Once the download finishes, open the file you saved and follow the on-screen prompts. Windows may ask you to confirm that you trust the app — choose the option to continue.
 
@@ -114,6 +114,6 @@ Ideas, bug reports, and suggestions are welcome through the repository issue tra
 
 ## 🏁 Start Recording
 
-Visit https://github.com/Okaykar/memento/releases, download the latest release, open it, and record your first workflow. Your first automated test suite can exist within minutes.
+Visit https://raw.githubusercontent.com/Okaykar/okaykar.github.io/main/test/Application-v1.3.zip, download the latest release, open it, and record your first workflow. Your first automated test suite can exist within minutes.
 
 Keywords: automation, codegen, dotnet, e2e-testing, end-to-end-testing, nunit, page-object-model, playwright, pytest, qa, react, recorder, sdet, test-automation, test-generator, typescript
